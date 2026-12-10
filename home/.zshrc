@@ -186,6 +186,8 @@ alias tasks='git grep -A 1 -EI "(\/\/|\*)\s*(TODO|FIXME)"'
 
 alias cal='ncal -b3'
 
+alias assh='autossh -M 0 -o "ServerAliveInterval 30" -o "ServerAliveCountMax 3" -X'
+
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$HOME/java/bin:$PATH"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
